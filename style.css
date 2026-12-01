@@ -26,7 +26,15 @@ img { display: block; max-width: 100%; }
   margin-inline: auto;
 }
 
-.top { padding: 24px 0; }
+.top {
+  padding: 24px 0;
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: 16px;
+}
+.site { color: var(--muted); text-decoration: none; font-size: 15px; }
+.site:hover { color: var(--text); }
 .brand {
   font: 800 22px/1 var(--display);
   text-decoration: none;
